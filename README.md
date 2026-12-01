@@ -6,8 +6,8 @@
 - 저장 실패, 서버 종료, 응답 유실을 장애 주입 실험으로 재현하고 고쳤습니다.
 - 노무법인의 서식 업무 프로그램을 혼자 수주해, 여러 AI가 나눠 구현하고 서로 검토하는 개발 환경으로 만들고 있습니다.
 
-**포트폴리오** · https://ljyeon12.github.io/portfolio/  
-**이력서** · [PDF](https://ljyeon12.github.io/portfolio/resume-be.pdf)  
+**포트폴리오** · https://ljyeon-portfolio.vercel.app/  
+**이력서** · [PDF](https://ljyeon-portfolio.vercel.app/resume-be.pdf)  
 **연락** · juyeon010530@gmail.com
 
 ### 대표 작업
